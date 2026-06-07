@@ -1,0 +1,17 @@
+{
+  "n_requests": 50,
+  "seed": 11,
+  "train_requests": 35,
+  "test_requests": 15,
+  "runtime_predictor_mae_ms": 0.10959443332072362,
+  "runtime_predictor_r2": 0.9700924702845329,
+  "outputs": [
+    "synthetic_nodes.csv",
+    "synthetic_edges.csv",
+    "request_level_results.csv",
+    "summary_metrics.csv",
+    "bottleneck_attribution.csv",
+    "method_comparison.png",
+    "transfer_vs_latency.png"
+  ]
+}

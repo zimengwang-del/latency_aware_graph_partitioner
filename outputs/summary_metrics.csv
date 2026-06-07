@@ -1,0 +1,6 @@
+,makespan_ms,makespan_ms,makespan_ms,transfer_latency_ms,transfer_latency_ms,transfer_latency_ms,energy_proxy,energy_proxy,energy_proxy,balance_gap_ms,balance_gap_ms,balance_gap_ms,cross_device_edges,cross_device_edges,cross_device_edges
+,mean,median,std,mean,median,std,mean,median,std,mean,median,std,mean,median,std
+method,,,,,,,,,,,,,,,
+baseline_fastest_device,30.101,30.378,7.472,9.145,8.904,3.676,48.295,48.523,11.076,19.088,19.309,7.866,17.2,17.0,6.002
+baseline_single_gpu,35.822,36.443,8.316,0.0,0.0,0.0,55.525,56.487,12.889,35.822,36.443,8.316,0.0,0.0,0.0
+critical_path_partitioner,27.815,29.04,7.522,8.128,7.269,3.352,50.969,50.616,11.929,5.336,4.617,3.136,20.4,19.0,7.258
